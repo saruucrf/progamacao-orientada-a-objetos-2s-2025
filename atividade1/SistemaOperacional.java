@@ -1,4 +1,4 @@
-package Sistema_Computacional;
+package atividade1;
 
 public class SistemaOperacional {
     private Computador computador;
@@ -26,7 +26,7 @@ public class SistemaOperacional {
             return false;
         }
 
-        float tempoExecucao = (float) p.getQuantidadeOperacoes() /
+        float tempoExecucao = (float) computador.getQuantidadeOperacoes() /
                 (computador.getOperacoesPorSegundo() * computador.getNucleos());
 
         System.out.println("Programa executado com sucesso!");

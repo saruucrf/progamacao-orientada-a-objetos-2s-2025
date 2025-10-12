@@ -40,4 +40,9 @@ public class Computador {
     public void setOperacoesPorSegundo(Float operacoesPorSegundo) {
         this.operacoesPorSegundo = operacoesPorSegundo;
     }
+
+    public float getQuantidadeOperacoes() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'getQuantidadeOperacoes'");
+    }
 }
