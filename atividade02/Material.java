@@ -1,10 +1,11 @@
 package atividade02;
 
-public abstract class Material {
+public abstract class Material implements ItemEmprestavel{
     private String titulo;
     private Integer anoPublicacao;
 
     public abstract void descricao();
+    public abstract void exibirInfo();
 
     public Material(String titulo, Integer anoPublicacao) {
         this.titulo = titulo;

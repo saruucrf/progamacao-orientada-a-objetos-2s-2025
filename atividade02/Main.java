@@ -1,5 +1,4 @@
 package atividade02;
-
 import java.util.ArrayList;
 import java.util.Scanner;
 
@@ -11,6 +10,14 @@ public class Main {
         ArrayList<Material> materiais = new ArrayList<>();
         ArrayList<Emprestimo> emprestimos = new ArrayList<>();
 
+
+        // Exemplo Fixo
+        Colecao UCB = new Colecao("Samuel", 20);
+        Livro l = new Livro("Livro 1", 2025, "Joao");
+        Emprestimo e1 = new Emprestimo(null, l, null, null, l)
+        emprestimos.add(e1);
+            
+        
         int opcao;
 
         do {
