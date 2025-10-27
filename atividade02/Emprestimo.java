@@ -1,12 +1,12 @@
 package atividade02;
 
-public class Emprestimo  {
+public class Emprestimo {
     private TomadorEmprestimo tomadorEmprestimo;
     private ItemEmprestavel itemEmprestavel;
     private String dataEmprestimo;
     private String dataDevolucao;
 
-    public Emprestimo(TomadorEmprestimo tomadorEmprestimo, Material material, String dataEmprestimo, String dataDevolucao, ItemEmprestavel itemEmprestavel) {
+    public Emprestimo(TomadorEmprestimo tomadorEmprestimo, ItemEmprestavel itemEmprestavel, String dataEmprestimo, String dataDevolucao) {
         this.tomadorEmprestimo = tomadorEmprestimo;
         this.itemEmprestavel = itemEmprestavel;
         this.dataEmprestimo = dataEmprestimo;
@@ -50,7 +50,7 @@ public class Emprestimo  {
         System.out.println("Data da devolução: " + this.dataDevolucao);
         System.out.println("TomadorEmprestimo vinculada");
         this.tomadorEmprestimo.exibirInfo();
-        System.out.println("Material vinculada");
+        System.out.println("ItemEmprestavel vinculada");
         this.itemEmprestavel.descricao();
     }
 }

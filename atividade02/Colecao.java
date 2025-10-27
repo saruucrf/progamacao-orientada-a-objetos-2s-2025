@@ -1,14 +1,13 @@
 package atividade02;
 
-public class Colecao implements ItemEmprestavel {
+public class Colecao implements ItemEmprestavel{
     private String proprietario;
-    private Integer qtdItens;
+    private Integer qtItens;
 
-
-public Colecao(String proprietario, Integer qtdItens) {
-    this.proprietario = proprietario;
-    this.qtdItens = qtdItens;
-}
+    public Colecao(String proprietario, Integer qtItens) {
+        this.proprietario = proprietario;
+        this.qtItens = qtItens;
+    }
 
     public String getProprietario() {
         return this.proprietario;
@@ -18,16 +17,16 @@ public Colecao(String proprietario, Integer qtdItens) {
         this.proprietario = proprietario;
     }
 
-    public Integer getQtdItens() {
-        return this.qtdItens;
+    public Integer getQtItens() {
+        return this.qtItens;
     }
 
-    public void setQtdItens(Integer qtdItens) {
-        this.qtdItens = qtdItens;
+    public void setQtItens(Integer qtItens) {
+        this.qtItens = qtItens;
     }
 
-    public void exibirInfo(){
-        System.out.println("Proprietário " + this.proprietario);
-        System.out.println("Qtd. de itens emprestados: " + this.qtdItens);
+    public void descricao(){
+        System.out.println("Proprietário: " + this.proprietario);
+        System.out.println("Qt. Itens: " + this.qtItens);
     }
 }

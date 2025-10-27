@@ -1,4 +1,5 @@
 package atividade02;
+
 import java.util.ArrayList;
 import java.util.Scanner;
 
@@ -12,12 +13,12 @@ public class Main {
 
 
         // Exemplo Fixo
-        Colecao UCB = new Colecao("Samuel", 20);
-        Livro l = new Livro("Livro 1", 2025, "Joao");
-        Emprestimo e1 = new Emprestimo(null, l, null, null, l)
+        Instituicao UCB = new Instituicao("UCB", "123456", "Brasilia-DF");
+        Colecao c1 = new Colecao("Pedro", 10);
+        Emprestimo e1 = new Emprestimo(UCB, c1, "20/10/2025", "21/10/2025");
         emprestimos.add(e1);
-            
-        
+
+
         int opcao;
 
         do {
@@ -44,8 +45,16 @@ public class Main {
                     System.out.print("Matrícula: ");
                     int matricula = sc.nextInt();
                     sc.nextLine();
-                    pessoas.add(new Usuario(nomeU, emailU, matricula));
-                    System.out.println("Usuário cadastrado com sucesso!\n");
+                    try {
+                        pessoas.add(new Usuario(nomeU, emailU, matricula));
+                        System.out.println("Usuario cadastrado com sucesso!");
+                    } catch (NomeInvalidoException e) {
+                        System.out.println("Nome Invalido");
+                    } catch (EmailInvalidoException e) {
+                        System.out.println("Email Invalido");
+                    } catch (Exception e) {
+                        System.out.println("Algo deu errado ;(");
+                    }
                     break;
 
                 case 2:
@@ -123,10 +132,16 @@ public class Main {
                     System.out.print("Data de devolução: ");
                     String dataD = sc.nextLine();
 
-                    emprestimos.add(new Emprestimo(pessoas.get(idxUsuario),
+                    try {
+                        emprestimos.add(new Emprestimo(pessoas.get(idxUsuario),
                                                    materiais.get(idxMaterial),
                                                    dataE, dataD));
-                    System.out.println("Empréstimo cadastrado!\n");
+                        System.out.println("Empréstimo cadastrado!\n");
+                        
+                    } catch (IndexOutOfBoundsException e) {
+                        System.out.println("Escolha um opcao valida na lista de pessoas e materiais");
+                    }
+                   
                     break;
 
                 case 8:

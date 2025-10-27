@@ -3,9 +3,17 @@ package atividade02;
 public class Usuario extends Pessoa{
     private Integer matricula;
 
-    public Usuario(String nome, String email, Integer matricula){
+    public Usuario(String nome, String email, Integer matricula) throws Exception{
         super(nome, email);
         this.matricula = matricula;
+
+        if(nome == null || nome.length() < 1){
+            throw new Exception("Nome Invalido");
+        }
+
+        if(email == null || email.length() < 3){
+            throw new Exception("Email Invalido");
+        }
     }
 
     public Integer getMatricula() {

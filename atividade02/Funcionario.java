@@ -1,4 +1,5 @@
 package atividade02;
+
 public class Funcionario extends Pessoa{
     private String cargo;
 

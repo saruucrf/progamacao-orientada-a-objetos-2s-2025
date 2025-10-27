@@ -5,7 +5,6 @@ public abstract class Material implements ItemEmprestavel{
     private Integer anoPublicacao;
 
     public abstract void descricao();
-    public abstract void exibirInfo();
 
     public Material(String titulo, Integer anoPublicacao) {
         this.titulo = titulo;

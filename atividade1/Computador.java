@@ -42,7 +42,6 @@ public class Computador {
     }
 
     public float getQuantidadeOperacoes() {
-        // TODO Auto-generated method stub
         throw new UnsupportedOperationException("Unimplemented method 'getQuantidadeOperacoes'");
     }
 }
